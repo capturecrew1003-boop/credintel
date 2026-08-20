@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CredIntel — Global Business Intelligence | Narayan</title>
+<meta name="description" content="CredIntel is a business intelligence and credit-risk intelligence platform designed by Narayan. Search, analyze and monitor businesses using authorized and public data sources.">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="CredIntel — Business Intelligence">
+<meta property="og:description" content="Search, analyze and monitor businesses from one intelligence workspace.">
+<style>
+:root{--navy:#07112b;--blue:#3d6df2;--cyan:#20c8c8;--ink:#0b1225;--muted:#647089;--line:#e5e9f2;--bg:#f6f8fc;--card:#fff;--green:#0b9b69;--red:#e24d62}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial;color:var(--ink);background:var(--bg)}button,input{font:inherit}.nav{height:74px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 6%;position:sticky;top:0;z-index:20}.brand{font-weight:900;font-size:25px;letter-spacing:-1.2px}.brand span{color:var(--blue)}.brand small{font-size:9px;color:#9aa4b5;margin-left:4px}.navlinks{display:flex;gap:27px;font-size:14px;color:#4e5b72}.navlinks a:hover{color:var(--blue)}.btn{border:0;border-radius:11px;padding:12px 18px;font-weight:800;cursor:pointer}.primary{background:var(--blue);color:white;box-shadow:0 8px 22px #3d6df230}.light{background:#edf2ff;color:#2457ca}
+.hero{position:relative;overflow:hidden;padding:100px 7% 115px;background:radial-gradient(circle at 15% 20%,#dce6ff,transparent 31%),radial-gradient(circle at 85% 25%,#dff9f5,transparent 28%),linear-gradient(135deg,#f7f9ff,#fff)}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #8da7ef35;border-radius:50%}.hero:before{width:500px;height:500px;right:-170px;top:-210px}.hero:after{width:350px;height:350px;left:-170px;bottom:-220px}.hero .inner{position:relative;z-index:2;max-width:1120px;margin:auto;text-align:center}.pill{display:inline-block;border:1px solid #d7e1ff;background:#fff;border-radius:99px;padding:7px 13px;font-size:11px;font-weight:850;color:#2459ce;letter-spacing:.6px}h1{font-size:clamp(43px,7vw,78px);line-height:.98;letter-spacing:-4px;margin:23px auto 19px;max-width:1000px}.hero p{max-width:760px;margin:auto;color:#5e6b81;font-size:18px;line-height:1.65}.search{max-width:800px;margin:34px auto 0;background:#fff;border:1px solid #d9dfeb;padding:8px;border-radius:17px;display:flex;box-shadow:0 18px 55px #13255b12}.search input{flex:1;border:0;outline:0;padding:13px 15px;font-size:16px;min-width:0}.search .btn{min-width:125px}.trust{font-size:12px;color:#8994a7;margin-top:13px}
+.wrap{max-width:1150px;margin:-52px auto 0;padding:0 22px;position:relative;z-index:5}.panel{background:#fff;border:1px solid var(--line);border-radius:24px;padding:25px;box-shadow:0 20px 60px #111b3d12}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stat{border:1px solid var(--line);border-radius:15px;padding:17px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:25px;margin:7px 0}.up{color:var(--green);font-size:12px}.section{max-width:1150px;margin:auto;padding:95px 22px 20px}.section h2{font-size:42px;letter-spacing:-2px;text-align:center;margin:0 0 13px}.lead{text-align:center;max-width:700px;margin:0 auto 42px;color:var(--muted);line-height:1.6}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:25px;min-height:220px}.ico{width:44px;height:44px;border-radius:12px;background:#edf2ff;color:var(--blue);display:grid;place-items:center;font-weight:900}.feature h3{margin:18px 0 8px}.feature p{font-size:14px;color:var(--muted);line-height:1.6}.workflow{display:grid;grid-template-columns:1fr 1fr;gap:20px}.big{background:var(--navy);color:#fff;border-radius:25px;padding:35px}.big h2{text-align:left;color:#fff;margin:0 0 12px}.big p{color:#c4cde3;line-height:1.6}.steps{display:grid;gap:11px;margin-top:24px}.step{display:flex;gap:13px;align-items:flex-start;padding:14px;background:#fff;border:1px solid var(--line);border-radius:14px}.num{width:28px;height:28px;border-radius:8px;background:#edf2ff;color:var(--blue);display:grid;place-items:center;font-weight:900;flex:none}.step b{font-size:14px}.step span{display:block;color:var(--muted);font-size:12px;margin-top:3px}.api{background:#0c1533;border:1px solid #29365f;border-radius:18px;padding:20px;color:#d6def2;font:13px ui-monospace,SFMono-Regular,Consolas,monospace;line-height:1.7;overflow:auto}.api .key{color:#80a8ff}.api .str{color:#7ee0c3}.owner{margin:75px auto 0;max-width:900px;background:linear-gradient(135deg,#edf2ff,#fff);border:1px solid #dce4f8;border-radius:25px;padding:34px;text-align:center}.owner h2{margin:0 0 9px;font-size:30px}.owner p{color:var(--muted);line-height:1.6}.owner strong{color:var(--blue)}footer{margin-top:90px;background:#fff;border-top:1px solid var(--line);padding:35px 6%;display:flex;justify-content:space-between;color:#778398;font-size:12px}.modal{position:fixed;inset:0;background:#07112b99;display:none;align-items:center;justify-content:center;padding:20px;z-index:50}.modal.open{display:flex}.modalbox{width:min(650px,100%);background:#fff;border-radius:22px;padding:27px}.close{float:right;background:#f2f4f7}.result{margin-top:18px;background:#f8fafc;border-radius:15px;padding:17px;border:1px solid var(--line)}.badge{display:inline-block;padding:5px 9px;border-radius:99px;background:#e9f8f2;color:var(--green);font-size:11px;font-weight:800}
+@media(max-width:800px){.navlinks{display:none}.hero{padding-top:75px}h1{letter-spacing:-2.5px}.stats{grid-template-columns:1fr 1fr}.grid3,.workflow{grid-template-columns:1fr}.section h2{font-size:33px}footer{display:block}.foot2{margin-top:10px}.search input{width:50%}}
+</style>
+</head>
+<body>
+<nav class="nav">
+<div class="brand">cred<span>intel</span><small>™</small></div>
+<div class="navlinks"><a href="#platform">Platform</a><a href="#workflow">Workflow</a><a href="#connect">Connect</a><a href="#security">Security</a></div>
+<button class="btn primary" onclick="openSearch()">Try Demo</button>
+</nav>
+
+<header class="hero">
+<div class="inner">
+<div class="pill">BUSINESS INTELLIGENCE • CREDIT • RISK • MONITORING</div>
+<h1>Know the business before you make the decision.</h1>
+<p>One intelligence workspace to discover, analyze and monitor businesses using authorized, public and licensed data sources.</p>
+<div class="search"><input id="heroSearch" placeholder="Company name, CIN, PAN or LLPIN"><button class="btn primary" onclick="search()">Search business</button></div>
+<div class="trust">Built for lenders, NBFCs, insurers and supply-chain finance teams.</div>
+</div>
+</header>
+
+<div class="wrap"><div class="panel"><div class="stats">
+<div class="stat"><small>Businesses indexed</small><strong>8,420+</strong><span class="up">↑ 6.8% MoM</span></div>
+<div class="stat"><small>Risk signals</small><strong>126</strong><span style="color:var(--red);font-size:12px">↑ 3.2% MoM</span></div>
+<div class="stat"><small>Reports generated</small><strong>18.6K</strong><span class="up">↑ 11.4%</span></div>
+<div class="stat"><small>Decision confidence</small><strong>91%</strong><span class="up">Strong</span></div>
+</div></div></div>
+
+<section class="section" id="platform">
+<h2>Every signal. One view.</h2>
+<p class="lead">CredIntel is designed to turn scattered business information into structured intelligence, with source attribution and freshness visible to the reviewer.</p>
+<div class="grid3">
+<div class="feature"><div class="ico">01</div><h3>Company Intelligence</h3><p>Corporate identity, directors, related entities, filings, charges and business profile in one workspace.</p></div>
+<div class="feature"><div class="ico">02</div><h3>Financial Signals</h3><p>Analyze available financial metrics, growth trends and key changes to support structured review.</p></div>
+<div class="feature"><div class="ico">03</div><h3>Compliance & GST</h3><p>Bring authorized GST and compliance indicators into the same company-level intelligence profile.</p></div>
+<div class="feature"><div class="ico">04</div><h3>Legal Intelligence</h3><p>Surface publicly available litigation and adverse legal signals with source and timestamp context.</p></div>
+<div class="feature"><div class="ico">05</div><h3>Risk Engine</h3><p>Combine signals into configurable risk indicators. The platform supports decisions; it does not replace human underwriting.</p></div>
+<div class="feature"><div class="ico">06</div><h3>Continuous Monitoring</h3><p>Watch companies for meaningful changes and route alerts to the teams responsible for review.</p></div>
+</div>
+</section>
+
+<section class="section" id="workflow">
+<div class="workflow">
+<div class="big"><h2>From search to decision.</h2><p>A simple workflow for modern credit and business-risk teams.</p>
+<div class="steps">
+<div class="step"><div class="num">1</div><div><b>Identify</b><span>Search by company name or identifier.</span></div></div>
+<div class="step"><div class="num">2</div><div><b>Enrich</b><span>Collect permitted data from connected sources.</span></div></div>
+<div class="step"><div class="num">3</div><div><b>Analyze</b><span>Normalize signals and calculate configurable indicators.</span></div></div>
+<div class="step"><div class="num">4</div><div><b>Monitor</b><span>Track changes after the initial review.</span></div></div>
+</div></div>
+<div class="panel" id="connect"><h2 style="text-align:left;font-size:32px;margin-top:0">CredIntel Connect</h2><p style="color:var(--muted);line-height:1.6">API-first architecture for integrating business intelligence into your own underwriting or operations workflow.</p>
+<div class="api"><span class="key">POST</span> /v1/business/profile<br><br>{<br>&nbsp; <span class="key">"identifier"</span>: <span class="str">"CIN/PAN"</span>,<br>&nbsp; <span class="key">"include"</span>: [<span class="str">"financials"</span>, <span class="str">"gst"</span>, <span class="str">"legal"</span>],<br>&nbsp; <span class="key">"monitor"</span>: <span class="str">true</span><br>}</div><br><button class="btn primary" onclick="openSearch()">Request access</button></div>
+</div>
+</section>
+
+<section class="section" id="security">
+<div class="owner"><h2>Security by design.</h2><p>Production deployment should use encrypted transport, secure authentication, least-privilege access, rate limiting, audit logs, backups, secrets management and continuous monitoring. No internet-facing system can honestly promise to be 100% hack-proof.</p><p><strong>Founder / Owner: Narayan</strong></p></div>
+</section>
+
+<footer><div>© 2026 CredIntel. All rights reserved.</div><div class="foot2">Founded / owned by Narayan · Prototype data only</div></footer>
+
+<div class="modal" id="modal"><div class="modalbox"><button class="btn close" onclick="closeSearch()">✕</button><h2>Business Intelligence Demo</h2><p style="color:var(--muted)">This demo uses mock data. Production integrations require authorized/licensed data sources.</p><div class="result"><span class="badge">Demo result</span><h3 id="rname">ABC Manufacturing Pvt Ltd</h3><div style="color:var(--muted);font-size:13px">Risk indicator <b style="color:var(--green)">82 / 100</b> · Revenue ₹54 Cr · GST Active · 3 litigation records</div></div><br><button class="btn primary" onclick="closeSearch()">Close</button></div></div>
+<script>
+const modal=document.getElementById('modal');
+function openSearch(){modal.classList.add('open')}
+function closeSearch(){modal.classList.remove('open')}
+function search(){const q=document.getElementById('heroSearch').value.trim()||'ABC Manufacturing Pvt Ltd';document.getElementById('rname').textContent=q;openSearch()}
+</script>
+</body>
+</html>
