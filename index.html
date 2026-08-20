@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CredIntel — Business Credit Intelligence</title>
+<style>
+:root{--blue:#2166e8;--navy:#101936;--muted:#667085;--line:#e6e9f0;--bg:#f7f8fc}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial;color:#101828;background:var(--bg)}
+a{text-decoration:none;color:inherit}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.logo{font-size:26px;font-weight:850;letter-spacing:-1px}.logo i{color:var(--blue);font-style:normal}.navlinks{display:flex;gap:28px;color:#475467;font-size:14px}.navlinks a:hover{color:var(--blue)}
+.btn{border:0;border-radius:10px;padding:12px 18px;font-weight:750;cursor:pointer}.primary{background:var(--blue);color:#fff}.secondary{background:#edf3ff;color:#1857c7}
+.hero{min-height:650px;padding:92px 7% 70px;text-align:center;background:
+radial-gradient(circle at 20% 25%,#dfe7ff 0,transparent 34%),
+radial-gradient(circle at 80% 35%,#ffedd8 0,transparent 32%),
+linear-gradient(135deg,#f4f6ff,#fffaf5);position:relative;overflow:hidden}
+.hex{position:absolute;inset:0;opacity:.18;background-image:linear-gradient(30deg,#8ca6ed 12%,transparent 12.5%,transparent 87%,#8ca6ed 87.5%,#8ca6ed),linear-gradient(150deg,#8ca6ed 12%,transparent 12.5%,transparent 87%,#8ca6ed 87.5%,#8ca6ed);background-size:80px 140px}
+.hero>*{position:relative}.eyebrow{display:inline-block;padding:7px 12px;border:1px solid #d8e2ff;border-radius:99px;color:#245bd0;background:#fff;font-size:12px;font-weight:750}
+h1{max-width:930px;margin:24px auto 18px;font-size:clamp(40px,6vw,70px);line-height:1.03;letter-spacing:-3px;color:#0b1230}
+.hero p{max-width:750px;margin:0 auto;color:#596579;font-size:18px;line-height:1.6}
+.search{max-width:760px;margin:36px auto 0;background:#fff;border:1px solid #dce2ed;border-radius:17px;padding:8px;display:flex;box-shadow:0 15px 45px #273b7815}
+.search input{flex:1;border:0;outline:0;padding:13px 16px;font-size:16px;min-width:0}.search button{min-width:110px}
+.suggestion{font-size:13px;color:#667085;margin-top:12px}
+.dashboard{max-width:1050px;margin:-40px auto 70px;padding:0 22px;position:relative}.panel{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 55px #10182812;padding:24px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.metric{padding:18px;border:1px solid var(--line);border-radius:16px}.metric small{color:var(--muted)}.metric strong{display:block;font-size:25px;margin-top:7px}.up{color:#0c9b68;font-size:12px}
+.section{max-width:1100px;margin:0 auto;padding:70px 6%}.section h2{text-align:center;font-size:40px;letter-spacing:-1.5px;margin:0 0 12px}.section>p{text-align:center;color:var(--muted);max-width:680px;margin:0 auto 38px;line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px}.icon{width:44px;height:44px;border-radius:12px;background:#edf3ff;color:var(--blue);display:grid;place-items:center;font-weight:900}.card h3{margin:18px 0 8px}.card p{color:var(--muted);line-height:1.55;font-size:14px}
+.connect{background:var(--navy);color:#fff;border-radius:28px;padding:52px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}.connect h2{text-align:left;color:#fff;margin:0 0 14px}.connect p{color:#c8d2ed;text-align:left;margin:0 0 24px}.api{background:#172244;border:1px solid #33406b;border-radius:17px;padding:18px;font:13px ui-monospace,monospace;color:#cdd8f4}.api b{color:#83a8ff}
+footer{padding:35px 6%;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:#667085;font-size:13px}
+.modal{display:none;position:fixed;inset:0;background:#10182880;z-index:20;align-items:center;justify-content:center;padding:20px}.modal.show{display:flex}.modalbox{background:#fff;max-width:620px;width:100%;border-radius:22px;padding:28px}.close{float:right;background:#f2f4f7}.result{margin-top:20px;padding:18px;background:#f8fafc;border-radius:14px}
+@media(max-width:800px){.navlinks{display:none}.hero{padding-top:70px}h1{letter-spacing:-2px}.metrics{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}.connect{grid-template-columns:1fr;padding:32px}.section h2{font-size:32px}footer{display:block}.footer-right{margin-top:10px}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="logo">cred<span>intel</span><i>™</i></div>
+  <div class="navlinks"><a href="#solutions">Solutions</a><a href="#connect">Connect</a><a href="#reports">Reports</a><a href="#monitor">Monitoring</a></div>
+  <button class="btn primary" onclick="openModal()">Get Started</button>
+</nav>
+
+<section class="hero">
+<div class="hex"></div>
+<div class="eyebrow">CREDIT INTELLIGENCE FOR INDIAN BUSINESSES</div>
+<h1>Evaluate businesses with confidence.</h1>
+<p>Unify company, financial, GST, director, litigation and compliance signals into one standardized underwriting workflow.</p>
+<div class="search">
+<input id="company" placeholder="Enter Company name, PAN, LLPIN or CIN">
+<button class="btn primary" onclick="searchCompany()">Search</button>
+</div>
+<div class="suggestion">Try: ABC Manufacturing Pvt Ltd · CIN · PAN</div>
+</section>
+
+<section class="dashboard">
+<div class="panel">
+<div class="metrics">
+<div class="metric"><small>Companies indexed</small><strong>8,420+</strong><span class="up">↑ 6.8% MoM</span></div>
+<div class="metric"><small>Risk alerts</small><strong>126</strong><span style="color:#e54b5f;font-size:12px">↑ 3.2% MoM</span></div>
+<div class="metric"><small>Reports generated</small><strong>18.6K</strong><span class="up">↑ 11.4%</span></div>
+<div class="metric"><small>Decision confidence</small><strong>91%</strong><span class="up">Strong</span></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="solutions">
+<h2>One business. One view.</h2>
+<p>Designed for lenders, NBFCs, insurers and supply-chain finance teams that need faster, consistent business assessment.</p>
+<div class="cards">
+<div class="card"><div class="icon">01</div><h3>Business Intelligence</h3><p>Build a standardized company profile with corporate identity, financial trends, directors and business signals.</p></div>
+<div class="card"><div class="icon">02</div><h3>Risk & Credit Signals</h3><p>Bring financial, GST, legal and compliance indicators together into an easy-to-review risk view.</p></div>
+<div class="card" id="monitor"><div class="icon">03</div><h3>Continuous Monitoring</h3><p>Track material changes and surface alerts so your team can review risk after the initial decision.</p></div>
+</div>
+</section>
+
+<section class="section" id="reports">
+<div class="connect">
+<div>
+<h2>CredIntel Connect</h2>
+<p>Connect your underwriting workflow to a standardized business intelligence layer through an API-first architecture.</p>
+<button class="btn primary" onclick="openModal()">Request API Access</button>
+</div>
+<div class="api"><div><b>POST</b> /v1/business/profile</div><br>
+{<br>
+&nbsp;&nbsp;"identifier": "CIN/PAN",<br>
+&nbsp;&nbsp;"profile": true,<br>
+&nbsp;&nbsp;"risk_signals": true,<br>
+&nbsp;&nbsp;"monitor": true<br>
+}
+</div>
+</div>
+</section>
+
+<footer><div>© 2026 CredIntel. Prototype.</div><div class="footer-right">Mock data · Not a credit decision · Demo website</div></footer>
+
+<div class="modal" id="modal"><div class="modalbox">
+<button class="btn close" onclick="closeModal()">✕</button>
+<h2>Business Search</h2><p style="color:#667085">Prototype response using mock data.</p>
+<div class="result"><b id="resultName">ABC Manufacturing Pvt Ltd</b><br><small>Risk score: 82 · Revenue: ₹54 Cr · GST: Active · Litigation: 3 cases</small></div>
+<br><button class="btn primary" onclick="closeModal()">Continue</button>
+</div></div>
+
+<script>
+function openModal(){document.getElementById('modal').classList.add('show')}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+function searchCompany(){let v=document.getElementById('company').value.trim()||'ABC Manufacturing Pvt Ltd';document.getElementById('resultName').textContent=v;openModal()}
+</script>
+</body>
+</html>
